@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a problem with Campus Event Manager
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include real attendee names, email addresses, or screenshots containing personal information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+    validations:
+      required: false
