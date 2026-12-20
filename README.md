@@ -1,45 +1,54 @@
-# Campus Event Manager
+# Campus Flow
 
-A simple workspace for organizing campus events, managing registrations, and recording attendance.
+Campus Flow is a polished event planning workspace for campus communities. It helps organizers publish events, keep an attendee list, and record check-ins from one responsive dashboard.
 
-> This project is an early, local-first demo. The starter events and attendee records are sample data. New events and attendee details are saved in the current browser only.
+> **Demo status:** this is a client-side prototype. It has no server, sign-in, shared database, or access controls. Sample events and attendee records are fictional. Data you enter stays in the current browser profile.
 
-## Features
+## What you can do
 
-- Create, edit, publish, draft, and delete campus events.
-- Set each event’s category, time, location, description, and capacity.
-- Add attendee registrations and prevent duplicate email addresses for an event.
-- Track check-ins and view registration and attendance summaries.
-- Search events and filter by upcoming, past, or draft status.
-- Export an event’s attendee list as CSV.
-- Responsive layout for desktop and mobile screens.
+- See upcoming events, registrations, seat occupancy, and check-in progress at a glance.
+- Create, edit, publish, save drafts, search, filter, and delete events.
+- Track event category, date, time, location, capacity, and description.
+- Add attendees, catch duplicate email addresses, and prevent registrations after an event is full or over.
+- Mark arrivals from an event roster or the campus-wide attendee list.
+- Export an event’s attendee roster as a CSV file.
+- Review registration and attendance summaries by event and category.
+- Use the layout on desktop, tablet, and mobile screens.
 
-## Run locally
+## Run it locally
 
-**Requirements:** Node.js 20.19+ or 22.12+, and npm.
+You’ll need Node.js 20.19+ or 22.12+, and npm.
 
 ```bash
+git clone https://github.com/CODINGCLAWS001/campus-event-management.git
+cd campus-event-management
 npm ci
 npm run dev
 ```
 
-Open the local URL shown in the terminal. To create a production build:
+Open the local URL Vite prints in your terminal. To create and preview a production build:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Data and limitations
+You can run the lint checks with:
 
-This version uses browser `localStorage`; it has no server, authentication, shared database, or role permissions. Event data is available only in the browser profile where it was entered. Attendee names and email addresses are stored locally and included in CSV exports. Do not use this demo for sensitive student information or a real production registration system.
+```bash
+npm run lint
+```
 
-The initial dashboard is populated with clearly labeled sample events and sample attendee records. Replace or delete those records when trying the app with your own non-sensitive data.
+## Demo data and privacy
+
+The first visit starts with fictional sample events and addresses on `example.edu`. Use **Reset sample data** in the bottom-right corner to restore those examples. Events, names, and email addresses are stored in the browser’s `localStorage`; they are not sent to a server. Clearing site data in your browser removes them. CSV exports include attendee names and email addresses.
+
+This demo is not suitable for sensitive student data or live event operations. A production version needs a secure backend, authentication, permissions, backups, and a privacy review.
 
 ## Contributing
 
-Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Please include clear reproduction steps for bug reports and avoid submitting real attendee information in issues or screenshots.
+Bug reports and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Please use fictional details in issues and screenshots.
 
 ## License
 
-Campus Event Manager is released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE).
