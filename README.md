@@ -39,6 +39,14 @@ You can run the lint checks with:
 npm run lint
 ```
 
+## Live demo on GitHub Pages
+
+The repository includes a GitHub Actions workflow that builds and deploys the static app to:
+
+<https://codingclaws001.github.io/campus-event-management/>
+
+To turn publishing on, open the repository on GitHub and select **Settings → Pages → Build and deployment → Source → GitHub Actions**. After the deployment workflow finishes successfully, the link above opens the live demo. Future pushes to `main` deploy automatically.
+
 ## Demo data and privacy
 
 The first visit starts with fictional sample events and addresses on `example.edu`. Use **Reset sample data** in the bottom-right corner to restore those examples. Events, names, and email addresses are stored in the browser’s `localStorage`; they are not sent to a server. Clearing site data in your browser removes them. CSV exports include attendee names and email addresses.
